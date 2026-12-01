@@ -1,21 +1,21 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: node_JS_APP
+  name: node-mongo-app
   labels:
-    app: node_JS_APP
+    app: node-mongo-app
 spec:
   replicas: 2
   selector:
     matchLabels:
-      app: node_JS_APP
+      app: node-mongo-app
   template:
     metadata:
       labels:
-        app: node_JS_APP
+        app: node-mongo-app
     spec:
       containers:
-      - name: node_JS_APP
+      - name: node-mongo-app
 <<<<<<< HEAD
         image: mydevdocker2/node-mongo-app:38
 =======
