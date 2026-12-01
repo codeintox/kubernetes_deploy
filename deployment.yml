@@ -18,15 +18,15 @@ spec:
       - name: node-mongo-app
 <<<<<<< HEAD
 <<<<<<< HEAD
-        image: mydevdocker2/node-mongo-app:38
+        image: mydevdocker2/node-mongo-app:39
 =======
-        image: mydevdocker2/node-mongo-app:38
+        image: mydevdocker2/node-mongo-app:39
 >>>>>>> 446ab5c (image name update)
 =======
 
 
 
-        image: mydevdocker2/node-mongo-app:replaceImageTag
+        image: mydevdocker2/node-mongo-app:39
 
 >>>>>>> 236451c (replica&Selector name change)
         volumeMounts:
