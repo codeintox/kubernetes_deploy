@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: node_JS_APP
-        image: mydevdocker2/mypythonapp:v2
+        image: mydevdocker2/mypythonapp:replaceImageTag
         volumeMounts:
           - name: db-connection
             mountPath: /opt
