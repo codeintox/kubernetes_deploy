@@ -1,21 +1,21 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: python-app
+  name: node_JS_APP
   labels:
-    app: python-app
+    app: node_JS_APP
 spec:
   replicas: 2
   selector:
     matchLabels:
-      app: python-app
+      app: node_JS_APP
   template:
     metadata:
       labels:
-        app: python-app
+        app: node_JS_APP
     spec:
       containers:
-      - name: python-app
+      - name: node_JS_APP
         image: mydevdocker2/mypythonapp:v2
         volumeMounts:
           - name: db-connection
