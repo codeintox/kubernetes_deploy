@@ -16,7 +16,11 @@ spec:
     spec:
       containers:
       - name: node_JS_APP
+<<<<<<< HEAD
         image: mydevdocker2/mypythonapp:36
+=======
+        image: mydevdocker2/node-mongo-app:replaceImageTag
+>>>>>>> 446ab5c (image name update)
         volumeMounts:
           - name: db-connection
             mountPath: /opt
