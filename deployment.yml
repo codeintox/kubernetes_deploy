@@ -17,10 +17,18 @@ spec:
       containers:
       - name: node-mongo-app
 <<<<<<< HEAD
+<<<<<<< HEAD
         image: mydevdocker2/node-mongo-app:38
 =======
         image: mydevdocker2/node-mongo-app:38
 >>>>>>> 446ab5c (image name update)
+=======
+
+
+
+        image: mydevdocker2/node-mongo-app:replaceImageTag
+
+>>>>>>> 236451c (replica&Selector name change)
         volumeMounts:
           - name: db-connection
             mountPath: /opt
