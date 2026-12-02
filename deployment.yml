@@ -16,26 +16,12 @@ spec:
     spec:
       containers:
       - name: node-mongo-app
-<<<<<<< HEAD
-<<<<<<< HEAD
-        image: mydevdocker2/node-mongo-app:40
-=======
-        image: mydevdocker2/node-mongo-app:40
->>>>>>> 446ab5c (image name update)
-=======
 
 
 
         image: mydevdocker2/node-mongo-app:40
+     
 
->>>>>>> 236451c (replica&Selector name change)
-        volumeMounts:
-          - name: db-connection
-            mountPath: /opt
         ports:
-        - containerPort: 5000
-      volumes:
-       - name: db-connection
-         configMap:
-           name: test-cm  
+        - containerPort: 3404
 
