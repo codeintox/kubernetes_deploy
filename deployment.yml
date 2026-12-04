@@ -24,4 +24,14 @@ spec:
 
         ports:
         - containerPort: 3404
+        env:
+          - name: MONGO_USERNAME
+            value: "appuser"
+          - name: MONGO_PASSWORD
+            valueFrom:
+              secretKeyRef:
+                name: appuser-password
+                key: password
 
+          - name: MONGO_URI
+            value: "mongodb://$(MONGO_USERNAME):$(MONGO_PASSWORD)@my-mongo-svc.default.svc.cluster.local:27017/appdb?authSource=admin&replicaSet=my-mongodb"
