@@ -19,7 +19,7 @@ spec:
 
 
 
-        image: mydevdocker2/node-mongo-app:43
+        image: mydevdocker2/node-mongo-app:46
      
 
         ports:
