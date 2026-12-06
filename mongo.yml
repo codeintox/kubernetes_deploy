@@ -1,0 +1,21 @@
+apiVersion: mongodbcommunity.mongodb.com/v1
+kind: MongoDBCommunity
+metadata:
+  name: my-mongo
+  namespace: default
+spec:
+  members: 1          # use 1 for dev
+  type: ReplicaSet
+  version: "8.0.0"
+  security:
+    authentication:
+      modes: ["SCRAM"]
+  users:
+    - name: appuser
+      db: admin
+      passwordSecretRef:
+        name: appuser-password
+      roles:
+        - name: readWriteAnyDatabase
+          db: admin
+      scramCredentialsSecretName: appuser-scram
