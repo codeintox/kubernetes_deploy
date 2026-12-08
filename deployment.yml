@@ -35,3 +35,8 @@ spec:
 
           - name: MONGO_URI
             value: "mongodb://$(MONGO_USERNAME):$(MONGO_PASSWORD)@my-mongo-svc.default.svc.cluster.local:27017/appdb?authSource=admin&replicaSet=my-mongo"
+          - name: JWT_SECRET
+            valueFrom:
+              secretKeyRef:
+                name: app-secrets
+                key: jwt-secret
